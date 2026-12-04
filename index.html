@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+
+      <!-- Greeting Section -->
+      <section id="greeting-section">
+        <p id="date-display"></p>
+        <p id="time-display"></p>
+        <h1 id="greeting-text"></h1>
+      </section>
+
+      <!-- Focus Timer Section -->
+      <section id="timer-section">
+        <span id="timer-display">25:00</span>
+        <div class="timer-controls">
+          <button id="timer-start">Start</button>
+          <button id="timer-stop">Stop</button>
+          <button id="timer-reset">Reset</button>
+        </div>
+      </section>
+
+      <!-- To-Do List Section -->
+      <section id="todo-section">
+        <div class="todo-form">
+          <input type="text" id="todo-input" placeholder="Add a new task…" />
+          <button id="todo-submit">Add</button>
+        </div>
+        <p class="validation-msg" id="todo-validation"></p>
+        <ul id="todo-list"></ul>
+      </section>
+
+      <!-- Quick Links Section -->
+      <section id="links-section">
+        <div class="links-form">
+          <input type="text" id="link-label" placeholder="Label" />
+          <input type="url" id="link-url" placeholder="https://…" />
+          <button id="link-submit">Add</button>
+        </div>
+        <p class="validation-msg" id="links-validation"></p>
+        <div id="links-panel"></div>
+      </section>
+
+    </main>
+    <script defer src="js/app.js"></script>
+  </body>
+</html>
